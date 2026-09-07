@@ -1,0 +1,5 @@
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+WORKER_API_TOKEN=
+# Base64-encoded 32-byte key. Generate with: openssl rand -base64 32
+TOKEN_ENCRYPTION_KEY=

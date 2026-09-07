@@ -1,0 +1,8 @@
+name = "hades-gmail-oauth"
+main = "src/index.ts"
+compatibility_date = "2026-09-05"
+
+[[kv_namespaces]]
+binding = "GMAIL_TOKENS"
+id = "08dabb9aa930486ca411a8d0e50b2e76"
+preview_id = "849e575d2b604d56ae93f04d99f2fd23"

@@ -1,0 +1,16 @@
+{
+  "name": "hades-gmail-oauth-worker",
+  "private": true,
+  "scripts": {
+    "check": "tsc --noEmit",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260905.1",
+    "typescript": "^5.9.2",
+    "wrangler": "^4.129.0"
+  }
+}
+

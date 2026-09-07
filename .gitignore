@@ -2,7 +2,11 @@
 .env
 .env.*
 !.env.example
+.dev.vars
+.wrangler/
 .hades_config.json
+
+node_modules/
 
 # Python/runtime artifacts
 __pycache__/
